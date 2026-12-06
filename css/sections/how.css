@@ -1,4 +1,31 @@
-.how { display: flex; flex-direction: column; gap: 64px; }
+.how__pin { display: flex; flex-direction: column; gap: 64px; }
+
+/* ---------- Pinned: section ditahan, step muncul satu per satu ----------
+   Aktif hanya di layar lebar & cukup tinggi (diatur JS lewat .how--pinned). */
+.how--pinned { height: 320vh; }
+.how--pinned .how__pin {
+  position: sticky;
+  top: var(--header-h-scrolled);
+  height: calc(100vh - var(--header-h-scrolled));
+  justify-content: center;
+}
+.how--pinned .step {
+  opacity: .12;
+  transform: translateY(48px);
+  transition: opacity .6s cubic-bezier(.2, .7, .2, 1), transform .6s cubic-bezier(.2, .7, .2, 1);
+}
+.how--pinned .step.is-active { opacity: 1; transform: none; }
+
+.how__progress { display: none; height: 2px; background: var(--color-line); }
+.how--pinned .how__progress { display: block; }
+.how__progress-bar {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: var(--color-ink);
+  transform-origin: left;
+  transform: scaleX(var(--how-p, 0));
+}
 
 .steps {
   display: grid;
@@ -14,7 +41,7 @@
 .step__num { font-size: 16px; color: var(--color-gray-500); }
 
 @media (max-width: 960px) {
-  .how { gap: 40px; }
+  .how__pin { gap: 40px; }
   .steps { grid-template-columns: repeat(2, 1fr); gap: 40px 24px; }
   .step--offset-1, .step--offset-2 { padding-top: 0; }
   .step:nth-child(even) { padding-top: 48px; }

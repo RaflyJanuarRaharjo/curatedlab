@@ -16,7 +16,6 @@
 .js [data-reveal="scale"] { transform: scale(.96); }
 .js [data-reveal].is-visible { opacity: 1; transform: none; }
 .js [data-reveal].is-settled { transition-delay: 0ms; }
-.js .step.is-settled { transition: transform .25s ease-out; }
 
 /* ---------- Hero: teks masuk saat load ---------- */
 .js .hero__title,
@@ -27,17 +26,6 @@
 }
 .js .hero__lead { animation-delay: .15s; }
 @keyframes hero-in { to { opacity: 1; transform: none; } }
-
-/* ---------- Hero video: melebar dari container ke full-bleed ---------- */
-.hero__media {
-  --p: 0; /* 0 → 1, diisi oleh JS */
-  clip-path: inset(0 calc(var(--gutter) * (1 - var(--p))) round calc(16px * (1 - var(--p))));
-  will-change: clip-path;
-}
-.hero__video {
-  transform: scale(calc(1.12 - .12 * var(--p)));
-  will-change: transform;
-}
 
 /* ---------- Header mengecil saat scroll ---------- */
 .site-header__inner { transition: padding .35s ease; }
@@ -67,9 +55,6 @@
 .work-card { transition: opacity .4s ease, transform .4s ease; }
 .work-card.is-leaving { opacity: 0; transform: scale(.97); }
 
-/* ---------- Parallax steps (desktop) ---------- */
-.step { will-change: transform; }
-
 /* ---------- Sticky ---------- */
 @media (min-width: 961px) {
   .faq__intro {
@@ -92,10 +77,7 @@
 
 /* ---------- Mobile: matikan efek berat ---------- */
 @media (max-width: 960px) {
-  .hero__media { clip-path: none; }
-  .hero__video { transform: none; }
   .stats__price-value { transform: none; }
-  .step { transform: none !important; }
 }
 
 /* ---------- Reduced motion ---------- */
@@ -103,6 +85,5 @@
   .js [data-reveal],
   .js .hero__title,
   .js .hero__lead { opacity: 1 !important; transform: none !important; animation: none !important; }
-  .hero__media { clip-path: none; }
-  .hero__video, .stats__price-value, .step { transform: none !important; }
+  .stats__price-value { transform: none !important; }
 }

@@ -31,6 +31,7 @@
   /* Layout */
   --container: 1280px;
   --gutter: clamp(20px, 5.55vw, 80px);
-  --section-gap: clamp(72px, 8.4vw, 121px);
+  --section-gap: clamp(120px, 13.9vw, 200px);
+  --header-h-scrolled: 64px;
   --radius-pill: 999px;
 }

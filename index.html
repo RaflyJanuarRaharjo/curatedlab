@@ -66,12 +66,17 @@
         </p>
       </div>
 
-      <div class="hero__media">
-        <!-- Taruh file video di assets/video/hero.mp4 -->
-        <video class="hero__video" autoplay muted loop playsinline preload="metadata">
-          <source src="assets/video/hero.mp4" type="video/mp4" />
-        </video>
-        <span class="pill pill--dark hero__label">Sample designs · fictional businesses</span>
+      <!-- Showcase: video ditahan (sticky) lalu membesar sampai full layar saat di-scroll -->
+      <div class="hero__showcase">
+        <div class="hero__sticky">
+          <div class="hero__frame">
+            <!-- Taruh file video di assets/video/hero.mp4 -->
+            <video class="hero__video" autoplay muted loop playsinline preload="metadata">
+              <source src="assets/video/hero.mp4" type="video/mp4" />
+            </video>
+            <span class="pill pill--dark hero__label">Sample designs · fictional businesses</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -186,33 +191,36 @@
 
       <!-- ============ HOW IT WORKS ============ -->
       <section class="how" id="how-it-works">
-        <header class="section-head">
-          <h2 class="section-head__title">How it works</h2>
-          <p class="section-head__desc">From the first chat to final files. Four simple steps, done together with you.</p>
-        </header>
+        <div class="how__pin">
+          <header class="section-head">
+            <h2 class="section-head__title">How it works</h2>
+            <p class="section-head__desc">From the first chat to final files. Four simple steps, done together with you.</p>
+          </header>
 
-        <ol class="steps">
-          <li class="step">
-            <div class="step__media placeholder"></div>
-            <p class="step__title">Say hi on WhatsApp and tell us about your business and what needs fixing.</p>
-            <span class="step__num">~01~</span>
-          </li>
-          <li class="step step--offset-1">
-            <div class="step__media placeholder"></div>
-            <p class="step__title">Send your brief: photos, product names, prices, and where people order.</p>
-            <span class="step__num">~02~</span>
-          </li>
-          <li class="step step--offset-2">
-            <div class="step__media placeholder"></div>
-            <p class="step__title">Pay a 50% deposit and we get to work. Most orders take 7 working days.</p>
-            <span class="step__num">~03~</span>
-          </li>
-          <li class="step">
-            <div class="step__media placeholder"></div>
-            <p class="step__title">Review it with two rounds of small revisions. Final files come once it’s fully paid.</p>
-            <span class="step__num">~04~</span>
-          </li>
-        </ol>
+          <ol class="steps">
+            <li class="step">
+              <div class="step__media placeholder"></div>
+              <p class="step__title">Say hi on WhatsApp and tell us about your business and what needs fixing.</p>
+              <span class="step__num">~01~</span>
+            </li>
+            <li class="step step--offset-1">
+              <div class="step__media placeholder"></div>
+              <p class="step__title">Send your brief: photos, product names, prices, and where people order.</p>
+              <span class="step__num">~02~</span>
+            </li>
+            <li class="step step--offset-2">
+              <div class="step__media placeholder"></div>
+              <p class="step__title">Pay a 50% deposit and we get to work. Most orders take 7 working days.</p>
+              <span class="step__num">~03~</span>
+            </li>
+            <li class="step">
+              <div class="step__media placeholder"></div>
+              <p class="step__title">Review it with two rounds of small revisions. Final files come once it’s fully paid.</p>
+              <span class="step__num">~04~</span>
+            </li>
+          </ol>
+          <div class="how__progress" aria-hidden="true"><span class="how__progress-bar"></span></div>
+        </div>
       </section>
 
       <!-- ============ PRICING ============ -->

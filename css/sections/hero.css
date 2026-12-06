@@ -4,7 +4,7 @@
   justify-content: center;
   gap: 85px;
   padding-top: 55px;
-  padding-bottom: 59px;
+  padding-bottom: 40px;
 }
 .hero__title {
   flex-shrink: 0;
@@ -23,17 +23,48 @@
   color: var(--color-lead);
 }
 
-.hero__media {
+/* ---------- Showcase video (expand on scroll) ----------
+   .hero__showcase memberi jarak scroll; .hero__sticky menempel di layar;
+   .hero__frame dipotong clip-path yang nilainya diubah JS (js/animations.js).
+   Ubah tinggi .hero__showcase untuk mengatur lama video "tertahan". */
+.hero__showcase {
   position: relative;
-  height: clamp(320px, 45.8vw, 659px);
-  background: var(--color-video);
+  height: 300vh;
+}
+.hero__sticky {
+  position: sticky;
+  top: var(--header-h-scrolled);
+  height: calc(100vh - var(--header-h-scrolled));
   overflow: hidden;
 }
-.hero__video { width: 100%; height: 100%; object-fit: cover; }
-.hero__label { position: absolute; right: 24px; bottom: 24px; }
+.hero__frame {
+  --inset-x: 0%;
+  --inset-top: 4%;
+  --inset-bottom: 40%;
+  --radius: 0px;
+  --zoom: 1.25;
+  position: absolute;
+  inset: 0;
+  background: var(--color-video);
+  clip-path: inset(var(--inset-top) var(--inset-x) var(--inset-bottom) round var(--radius));
+  will-change: clip-path;
+}
+.hero__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(var(--zoom));
+  will-change: transform;
+}
+.hero__label {
+  position: absolute;
+  right: calc(var(--inset-x) + 24px);
+  bottom: calc(var(--inset-bottom) + 24px);
+}
 
 @media (max-width: 960px) {
   .hero__intro { flex-direction: column; align-items: flex-start; gap: 20px; padding-top: 32px; padding-bottom: 32px; }
   .hero__title { flex-shrink: 1; }
-  .hero__label { right: 12px; bottom: 12px; font-size: 12px; }
+  .hero__showcase { height: 220vh; }
+  .hero__label { right: 12px; bottom: calc(var(--inset-bottom) + 12px); font-size: 12px; }
 }
