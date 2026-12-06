@@ -202,22 +202,77 @@
 
           <ol class="steps">
             <li class="step">
-              <div class="step__media placeholder"></div>
+              <div class="step__media illus illus--chat" aria-hidden="true">
+                <div class="chat">
+                  <div class="chat__head anim" style="--d:0s">
+                    <span class="chat__avatar">c</span>
+                    <span class="chat__who"><b>curatelab</b><small data-i18n="ill.online">online</small></span>
+                  </div>
+                  <div class="chat__body">
+                    <p class="bubble bubble--out anim" style="--d:.3s" data-i18n="ill.chat1">Hi! I run a small bakery.</p>
+                    <p class="bubble bubble--out anim" style="--d:.9s" data-i18n="ill.chat2">My menu and feed need a refresh.</p>
+                    <p class="bubble bubble--in typing"><span></span><span></span><span></span></p>
+                    <p class="bubble bubble--in anim" style="--d:2.6s" data-i18n="ill.chat3">Happy to help. Send us your brief!</p>
+                  </div>
+                </div>
+              </div>
               <p class="step__title" data-i18n="step.1">Say hi on WhatsApp and tell us about your business and what needs fixing.</p>
               <span class="step__num">~01~</span>
             </li>
             <li class="step step--offset-1">
-              <div class="step__media placeholder"></div>
+              <div class="step__media illus illus--brief" aria-hidden="true">
+                <div class="card brief">
+                  <p class="card__title anim" style="--d:0s" data-i18n="ill.brief">Your brief</p>
+                  <div class="brief__photos">
+                    <span class="anim" style="--d:.2s"></span><span class="anim" style="--d:.35s"></span><span class="anim" style="--d:.5s"></span>
+                  </div>
+                  <ul class="checklist">
+                    <li style="--d:.8s"><span class="check"></span><span data-i18n="ill.photos">Photos</span></li>
+                    <li style="--d:1.2s"><span class="check"></span><span data-i18n="ill.names">Product names</span></li>
+                    <li style="--d:1.6s"><span class="check"></span><span data-i18n="ill.prices">Prices</span></li>
+                    <li style="--d:2s"><span class="check"></span><span data-i18n="ill.where">Where to order</span></li>
+                  </ul>
+                </div>
+              </div>
               <p class="step__title" data-i18n="step.2">Send your brief: photos, product names, prices, and where people order.</p>
               <span class="step__num">~02~</span>
             </li>
             <li class="step step--offset-2">
-              <div class="step__media placeholder"></div>
+              <div class="step__media illus illus--pay" aria-hidden="true">
+                <div class="card pay anim" style="--d:0s">
+                  <div class="pay__row"><span data-i18n="ill.deposit">Deposit</span><b>50%</b></div>
+                  <div class="bar"><span class="bar__fill"></span></div>
+                  <span class="pill-mini anim" style="--d:1.3s" data-i18n="ill.paid">Paid ✓</span>
+                </div>
+                <div class="card days anim" style="--d:.5s">
+                  <div class="pay__row"><span data-i18n="ill.days">7 working days</span><b class="days__status"><span class="days__wip" data-i18n="ill.wip">In progress</span><span class="days__done" data-i18n="ill.ready">Ready</span></b></div>
+                  <div class="days__grid">
+                    <span style="--d:1.6s"></span><span style="--d:1.8s"></span><span style="--d:2s"></span><span style="--d:2.2s"></span><span style="--d:2.4s"></span><span style="--d:2.6s"></span><span style="--d:2.8s"></span>
+                  </div>
+                </div>
+              </div>
               <p class="step__title" data-i18n="step.3">Pay a 50% deposit and we get to work. Most orders take 7 working days.</p>
               <span class="step__num">~03~</span>
             </li>
             <li class="step">
-              <div class="step__media placeholder"></div>
+              <div class="step__media illus illus--review" aria-hidden="true">
+                <div class="phone anim" style="--d:0s">
+                  <div class="phone__bar"></div>
+                  <div class="phone__grid">
+                    <span style="--d:.2s"></span><span style="--d:.3s"></span><span style="--d:.4s"></span>
+                    <span style="--d:.5s"></span><span style="--d:.6s"></span><span style="--d:.7s"></span>
+                    <span style="--d:.8s"></span><span style="--d:.9s"></span><span style="--d:1s"></span>
+                  </div>
+                </div>
+                <div class="revs">
+                  <span class="pill-mini pill-mini--outline anim" style="--d:1.3s">Rev 1</span>
+                  <span class="pill-mini pill-mini--outline anim" style="--d:1.8s">Rev 2</span>
+                </div>
+                <div class="final anim" style="--d:2.5s">
+                  <span class="final__icon">↓</span>
+                  <span><b data-i18n="ill.final">Final files</b><small data-i18n="ill.fullyPaid">Fully paid · ready to use</small></span>
+                </div>
+              </div>
               <p class="step__title" data-i18n="step.4">Review it with two rounds of small revisions. Final files come once it’s fully paid.</p>
               <span class="step__num">~04~</span>
             </li>

@@ -16,7 +16,8 @@ curatelab/
 │   ├── animations.css      # Semua animasi (auto off jika reduced motion)
 │   └── sections/           # Satu file per section
 │       ├── header.css  hero.css  stats.css  work.css
-│       ├── how.css  pricing.css  faq.css  footer.css
+│       ├── how.css  how-illus.css (ilustrasi animasi How it works)
+│       ├── pricing.css  faq.css  footer.css
 ├── js/i18n.js              # Ganti bahasa EN/ID (kamus Bahasa Indonesia ada di sini)
 ├── js/main.js              # Mobile nav, filter Work, FAQ accordion, lang switch
 ├── js/animations.js        # Scroll reveal, hero expand, counter, parallax, tab indicator

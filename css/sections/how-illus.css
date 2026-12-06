@@ -1,0 +1,209 @@
+/* ==========================================================
+   How it works — ilustrasi tiap langkah (HTML + CSS, tanpa gambar)
+   Animasi berjalan saat step punya .is-active DAN .in-view
+   (diatur js/animations.js), jadi diputar ulang setiap kali step muncul lagi.
+   ========================================================== */
+
+.illus {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  background: #e9e9e9;
+  overflow: hidden;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--color-ink);
+}
+
+/* ---------- Elemen dasar ---------- */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .05);
+}
+.card__title { font-weight: 600; font-size: 13px; }
+
+.pill-mini {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-ink);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
+}
+.pill-mini--outline { background: #fff; color: var(--color-ink); border: 1px solid var(--color-line); }
+
+/* ---------- 01 · Chat ---------- */
+.chat { display: flex; flex-direction: column; gap: 12px; }
+.chat__head { display: flex; align-items: center; gap: 8px; }
+.chat__avatar {
+  display: grid; place-items: center;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--color-ink); color: #fff; font-weight: 800; font-size: 13px;
+}
+.chat__who { display: flex; flex-direction: column; line-height: 1.2; }
+.chat__who small { color: var(--color-gray-500); font-size: 10px; }
+.chat__body { display: flex; flex-direction: column; gap: 6px; }
+
+.bubble {
+  max-width: 82%;
+  padding: 7px 11px;
+  border-radius: 14px;
+  font-size: 12px;
+}
+.bubble--out { align-self: flex-end; background: var(--color-ink); color: #fff; border-bottom-right-radius: 4px; }
+.bubble--in  { align-self: flex-start; background: #fff; border-bottom-left-radius: 4px; }
+
+.typing { display: flex; gap: 3px; padding: 9px 11px; opacity: 0; }
+.typing span {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--color-gray-400);
+  animation: typing-dot 1s infinite ease-in-out;
+}
+.typing span:nth-child(2) { animation-delay: .15s; }
+.typing span:nth-child(3) { animation-delay: .3s; }
+
+/* ---------- 02 · Brief ---------- */
+.brief { display: flex; flex-direction: column; gap: 10px; }
+.brief__photos { display: flex; gap: 6px; }
+.brief__photos span {
+  flex: 1;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #d4d4d4, #bdbdbd);
+}
+.brief__photos span:nth-child(2) { background: linear-gradient(135deg, #c9c9c9, #a9a9a9); }
+.brief__photos span:nth-child(3) { background: linear-gradient(135deg, #dedede, #c4c4c4); }
+
+.checklist { display: flex; flex-direction: column; gap: 6px; }
+.checklist li { display: flex; align-items: center; gap: 8px; color: var(--color-gray-400); }
+.check {
+  position: relative;
+  width: 14px; height: 14px; flex-shrink: 0;
+  border: 1.5px solid var(--color-line);
+  border-radius: 4px;
+}
+.check::after {
+  content: "";
+  position: absolute;
+  left: 3.5px; top: .5px;
+  width: 4px; height: 8px;
+  border: solid #fff;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg) scale(0);
+}
+
+/* ---------- 03 · Deposit + 7 hari ---------- */
+.pay, .days { display: flex; flex-direction: column; gap: 10px; }
+.pay__row { display: flex; justify-content: space-between; align-items: baseline; }
+.pay__row b { font-family: var(--font-display); font-size: 18px; font-weight: 500; letter-spacing: -.02em; }
+.bar { height: 6px; border-radius: 99px; background: #eee; overflow: hidden; }
+.bar__fill { display: block; height: 100%; width: 0; background: var(--color-ink); border-radius: inherit; }
+
+.days__status { position: relative; font-size: 11px !important; font-family: var(--font-body) !important; }
+.days__done { position: absolute; right: 0; opacity: 0; }
+.days__grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.days__grid span { aspect-ratio: 1; border-radius: 4px; background: #eee; }
+
+/* ---------- 04 · Review ---------- */
+.illus--review { flex-direction: row; align-items: center; justify-content: center; gap: 14px; }
+.phone {
+  width: 46%;
+  padding: 8px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+}
+.phone__bar { width: 30%; height: 4px; margin: 0 auto 8px; border-radius: 9px; background: #e5e5e5; }
+.phone__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+.phone__grid span { aspect-ratio: 1; background: #d4d4d4; border-radius: 2px; }
+.phone__grid span:nth-child(3n + 2) { background: #bdbdbd; }
+.phone__grid span:nth-child(5) { background: var(--color-ink); }
+
+.revs { display: flex; flex-direction: column; gap: 6px; }
+.final {
+  position: absolute;
+  left: 16px; right: 16px; bottom: 14px;
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--color-ink);
+  color: #fff;
+}
+.final__icon {
+  display: grid; place-items: center;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: #fff; color: var(--color-ink); font-weight: 700;
+}
+.final span:last-child { display: flex; flex-direction: column; line-height: 1.25; }
+.final small { color: var(--color-gray-200); font-size: 10px; }
+.illus--review .phone, .illus--review .revs { margin-bottom: 44px; }
+
+/* ==========================================================
+   Animasi
+   ========================================================== */
+.js .illus .anim,
+.js .phone__grid span { opacity: 0; }
+
+.step.is-active.in-view .anim { animation: ill-pop .5s cubic-bezier(.2, .8, .2, 1.2) var(--d, 0s) both; }
+
+/* Chat: indikator mengetik muncul lalu hilang sebelum balasan */
+.step.is-active.in-view .typing {
+  animation: ill-typing 1.2s ease var(--typing-d, 1.4s) both;
+}
+
+/* Brief: checklist dicentang satu per satu */
+.step.is-active.in-view .checklist li { animation: ill-text .3s ease var(--d) both; }
+.step.is-active.in-view .check { animation: ill-check-box .3s ease var(--d) both; }
+.step.is-active.in-view .check::after { animation: ill-check-mark .3s cubic-bezier(.2, .8, .2, 1.4) calc(var(--d) + .1s) both; }
+
+/* Deposit: bar terisi 50%, lalu hari 1–7 terisi, status berganti */
+.step.is-active.in-view .bar__fill { animation: ill-bar .9s cubic-bezier(.6, 0, .2, 1) .5s both; }
+.step.is-active.in-view .days__grid span { animation: ill-day .3s ease var(--d) both; }
+.step.is-active.in-view .days__wip  { animation: ill-out .3s ease 3s both; }
+.step.is-active.in-view .days__done { animation: ill-in .3s ease 3.1s both; }
+
+/* Review: feed tersusun, revisi, lalu file final naik */
+.step.is-active.in-view .phone__grid span { animation: ill-tile .35s ease var(--d) both; }
+.step.is-active.in-view .final { animation: ill-rise .6s cubic-bezier(.2, .8, .2, 1) var(--d) both; }
+
+@keyframes ill-pop    { from { opacity: 0; transform: translateY(8px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes ill-rise   { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes ill-tile   { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: none; } }
+@keyframes ill-typing {
+  0%       { opacity: 0; max-height: 40px; padding-block: 9px; }
+  15%, 80% { opacity: 1; max-height: 40px; padding-block: 9px; }
+  100%     { opacity: 0; max-height: 0;    padding-block: 0; }
+}
+@keyframes typing-dot { 0%, 60%, 100% { transform: translateY(0); opacity: .5; } 30% { transform: translateY(-3px); opacity: 1; } }
+@keyframes ill-text   { to { color: var(--color-ink); } }
+@keyframes ill-check-box  { to { background: var(--color-ink); border-color: var(--color-ink); } }
+@keyframes ill-check-mark { to { transform: rotate(45deg) scale(1); } }
+@keyframes ill-bar    { to { width: 50%; } }
+@keyframes ill-day    { from { background: #eee; } to { background: var(--color-ink); } }
+@keyframes ill-out    { to { opacity: 0; } }
+@keyframes ill-in     { to { opacity: 1; } }
+
+/* Mobile: kotak ilustrasi ikut tinggi konten */
+@media (max-width: 560px) {
+  .illus { font-size: 13px; }
+}
+
+/* Reduced motion: langsung tampil di keadaan akhir */
+@media (prefers-reduced-motion: reduce) {
+  .js .illus .anim, .js .phone__grid span { opacity: 1; animation: none !important; }
+  .typing { display: none; }
+  .checklist li { color: var(--color-ink); }
+  .check { background: var(--color-ink); border-color: var(--color-ink); }
+  .check::after { transform: rotate(45deg) scale(1); }
+  .bar__fill { width: 50%; }
+  .days__grid span { background: var(--color-ink); }
+  .days__wip { opacity: 0; }
+  .days__done { opacity: 1; }
+}

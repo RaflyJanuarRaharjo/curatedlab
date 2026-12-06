@@ -140,6 +140,16 @@
     });
   };
 
+  /* 3c. Ilustrasi step: animasi diputar saat step terlihat di layar */
+  if ("IntersectionObserver" in window) {
+    const stepIO = new IntersectionObserver((entries) => {
+      entries.forEach((e) => e.target.classList.toggle("in-view", e.isIntersecting));
+    }, { threshold: 0.35 });
+    howSteps.forEach((step) => stepIO.observe(step));
+  } else {
+    howSteps.forEach((step) => step.classList.add("in-view"));
+  }
+
   let ticking = false;
 
   const update = () => {

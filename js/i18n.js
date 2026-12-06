@@ -104,7 +104,23 @@
     "footer.course": "Proyek mata kuliah kewirausahaan, FIB Universitas Brawijaya",
     "hero.title": "Profil bisnismu,<br /><span class=\"hero__title-muted\">dikurasi agar diklik</span>",
     "meta.title": "CurateLab — Profil bisnismu, dikurasi agar diklik",
-    "meta.description": "Kami mendesain feed, menu, highlight, bio, dan situsmu agar pengunjung cepat menemukan produk, harga, dan cara memesan."
+    "meta.description": "Kami mendesain feed, menu, highlight, bio, dan situsmu agar pengunjung cepat menemukan produk, harga, dan cara memesan.",
+    "ill.online": "online",
+    "ill.chat1": "Halo! Aku punya toko roti kecil.",
+    "ill.chat2": "Menu dan feed-ku perlu diperbarui.",
+    "ill.chat3": "Siap bantu. Kirim brief-mu ya!",
+    "ill.brief": "Brief kamu",
+    "ill.photos": "Foto",
+    "ill.names": "Nama produk",
+    "ill.prices": "Harga",
+    "ill.where": "Tempat order",
+    "ill.deposit": "DP",
+    "ill.paid": "Lunas DP ✓",
+    "ill.days": "7 hari kerja",
+    "ill.wip": "Dikerjakan",
+    "ill.ready": "Selesai",
+    "ill.final": "File final",
+    "ill.fullyPaid": "Sudah lunas · siap dipakai"
   };
 
   const SUPPORTED = ["en", "id"];
