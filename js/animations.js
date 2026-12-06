@@ -192,6 +192,7 @@
       if (e.target.closest(".tabs__item")) requestAnimationFrame(moveIndicator);
     });
     window.addEventListener("resize", moveIndicator);
+    document.addEventListener("langchange", () => requestAnimationFrame(moveIndicator));
     document.fonts?.ready.then(moveIndicator);
     moveIndicator();
   }

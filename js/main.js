@@ -16,14 +16,6 @@
     mobileNav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
   }
 
-  /* ---------- Language switch (UI state saja) ---------- */
-  document.querySelectorAll(".lang-switch__btn").forEach((btn, _, all) => {
-    btn.addEventListener("click", () => {
-      all.forEach((b) => b.classList.toggle("is-active", b === btn));
-      document.documentElement.lang = btn.dataset.lang;
-    });
-  });
-
   /* ---------- Work filter tabs ---------- */
   const tabs = document.querySelectorAll(".tabs__item");
   const cards = document.querySelectorAll(".work-card");

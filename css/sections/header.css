@@ -64,4 +64,5 @@
   }
   .mobile-nav a { padding: 12px 0; border-bottom: 1px solid var(--color-line-soft); }
   .mobile-nav.is-open { display: flex; }
+  .lang-switch--mobile { gap: 8px; padding-top: 16px; font-size: 18px; }
 }
