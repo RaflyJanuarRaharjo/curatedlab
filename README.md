@@ -13,10 +13,12 @@ curatelab/
 │   ├── tokens.css          # Warna, font, ukuran, spacing (design tokens)
 │   ├── base.css            # Reset + container + layout dasar
 │   ├── components.css      # Button, pill, placeholder, section header
+│   ├── animations.css      # Semua animasi (auto off jika reduced motion)
 │   └── sections/           # Satu file per section
 │       ├── header.css  hero.css  stats.css  work.css
 │       ├── how.css  pricing.css  faq.css  footer.css
 ├── js/main.js              # Mobile nav, filter Work, FAQ accordion, lang switch
+├── js/animations.js        # Scroll reveal, hero expand, counter, parallax, tab indicator
 └── assets/
     ├── video/hero.mp4      # (isi sendiri) video hero, muted/autoplay/loop
     └── images/work|steps/  # (isi sendiri) gambar karya & langkah

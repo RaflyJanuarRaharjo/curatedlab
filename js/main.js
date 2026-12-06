@@ -39,12 +39,16 @@
       });
 
       let visible = 0;
-      cards.forEach((card) => {
-        const match = filter === "all" || card.dataset.category.split(" ").includes(filter);
-        card.hidden = !match;
-        if (match) visible++;
-      });
-      if (empty) empty.hidden = visible > 0;
+      const matches = [...cards].map((card) => filter === "all" || card.dataset.category.split(" ").includes(filter));
+      visible = matches.filter(Boolean).length;
+
+      // Fade out dulu, lalu tukar kartu yang tampil
+      cards.forEach((card) => card.classList.add("is-leaving"));
+      setTimeout(() => {
+        cards.forEach((card, i) => { card.hidden = !matches[i]; });
+        requestAnimationFrame(() => cards.forEach((card) => card.classList.remove("is-leaving")));
+      }, 250);
+      if (empty) setTimeout(() => { empty.hidden = visible > 0; }, 250);
     });
   });
 
