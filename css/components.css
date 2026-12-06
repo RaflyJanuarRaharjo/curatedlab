@@ -1,0 +1,57 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.btn:hover { opacity: .85; }
+.btn--dark  { background: var(--color-ink); color: #fff; }
+.btn--light { background: #fff; color: var(--color-ink); }
+.btn--pill  { padding: 10px 20px; border-radius: var(--radius-pill); }
+.btn--block { width: 100%; padding: 14px; }
+
+/* ---------- Pill / badge ---------- */
+.pill {
+  display: inline-block;
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pill--dark  { background: var(--color-overlay); color: #fff; font-size: 13px; padding: 6px 12px; }
+.pill--light { background: #fff; color: var(--color-ink); font-size: 12px; line-height: 1.5; padding: 4px 12px; }
+
+/* ---------- Image placeholder ---------- */
+.placeholder { background: var(--color-placeholder); }
+.placeholder img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- Section header (title + description) ---------- */
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  padding-right: 40px;
+}
+.section-head__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-display);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-warm);
+  white-space: nowrap;
+}
+.section-head__desc {
+  max-width: 689px;
+  font-weight: 500;
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .section-head { flex-direction: column; gap: 16px; padding-right: 0; }
+}

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CurateLab — Your business profile, curated to be clicked</title>
+  <meta name="description" content="We design your feed, menu, highlights, bio, and site so visitors quickly find your products, prices, and ordering details." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <nav class="nav nav--primary" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#" class="logo" aria-label="CurateLab home">curatelab</a>
+
+      <div class="nav nav--secondary">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-lang="id">ID</button>
+        </div>
+        <span class="nav__divider" aria-hidden="true">|</span>
+        <a href="https://wa.me/" class="nav__cta" target="_blank" rel="noopener">Let’s Connect</a>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://wa.me/" target="_blank" rel="noopener">Let’s Connect</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__intro">
+        <h1 class="hero__title">
+          Your business profile,<br />
+          <span class="hero__title-muted">curated to be clicked</span>
+        </h1>
+        <p class="hero__lead">
+          We design your feed, menu, highlights, bio, and site so visitors quickly find your products, prices, and ordering details.
+        </p>
+      </div>
+
+      <div class="hero__media">
+        <!-- Taruh file video di assets/video/hero.mp4 -->
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+        </video>
+        <span class="pill pill--dark hero__label">Sample designs · fictional businesses</span>
+      </div>
+    </section>
+
+    <div class="container page-sections">
+
+      <!-- ============ ABOUT / STATS ============ -->
+      <section class="stats" id="services">
+        <div class="stats__bar">
+          <span class="stats__year">2026</span>
+          <span class="stats__today">Today</span>
+        </div>
+
+        <div class="stats__body">
+          <div class="stats__left">
+            <div>
+              <h2 class="stats__headline">We make small-business profiles easy to order from</h2>
+              <p class="stats__subline">Feed, menu, website, and more</p>
+            </div>
+            <p class="stats__tagline">One look at your profile should tell buyers what you sell, what it costs, and how to order.</p>
+          </div>
+
+          <div class="stats__right">
+            <div class="stats__count">
+              <span class="stats__number">7</span>
+              <span class="stats__label">Services, order one or all</span>
+              <a href="#work" class="btn btn--dark btn--pill">See our work</a>
+            </div>
+
+            <div class="services">
+              <p class="services__title">What we can do</p>
+              <ul class="services__list">
+                <li class="service-row">
+                  <span class="service-row__name">Feed design</span>
+                  <span class="service-row__tags"><span>Grid planning</span><span>Carousels</span><span>Post templates</span></span>
+                </li>
+                <li class="service-row">
+                  <span class="service-row__name">Digital menu</span>
+                  <span class="service-row__tags"><span>Price list</span><span>Digital &amp; print</span><span>Highlight version</span></span>
+                </li>
+                <li class="service-row">
+                  <span class="service-row__name">Highlight cover</span>
+                  <span class="service-row__tags"><span>Icons</span><span>Story covers</span><span>Brand colors</span></span>
+                </li>
+                <li class="service-row">
+                  <span class="service-row__name">Copywriting</span>
+                  <span class="service-row__tags"><span>Bio</span><span>Captions</span><span>Chat reply templates</span></span>
+                </li>
+                <li class="service-row">
+                  <span class="service-row__name">One-page website</span>
+                  <span class="service-row__tags"><span>Menu &amp; prices</span><span>Order button</span><span>Location &amp; hours</span></span>
+                </li>
+                <li class="service-row">
+                  <span class="service-row__name">Photo &amp; video</span>
+                  <span class="service-row__tags"><span>Product photos</span><span>Video editing</span><span>Malang shoots</span></span>
+                </li>
+                <li class="service-row">
+                  <span class="service-row__name">Print design</span>
+                  <span class="service-row__tags"><span>Stickers &amp; labels</span><span>Banners</span><span>Printed menus</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats__price">
+          <span class="stats__price-label">Packages start from</span>
+          <p class="stats__price-value"><span class="stats__currency">Rp</span><span class="stats__amount">99k</span></p>
+        </div>
+      </section>
+
+      <!-- ============ OUR WORK ============ -->
+      <section class="work" id="work">
+        <header class="section-head">
+          <h2 class="section-head__title">Our Work</h2>
+          <p class="section-head__desc">Explore how we craft your feed, menu, highlights, bio, and site to showcase your products, pricing, and ordering info with clarity and style.</p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Filter work">
+          <button class="tabs__item is-active" role="tab" aria-selected="true" data-filter="all">All works</button>
+          <button class="tabs__item" role="tab" aria-selected="false" data-filter="feed">Feed design</button>
+          <button class="tabs__item" role="tab" aria-selected="false" data-filter="menu">Menu &amp; pricelist</button>
+          <button class="tabs__item" role="tab" aria-selected="false" data-filter="highlight">Highlight cover</button>
+          <button class="tabs__item" role="tab" aria-selected="false" data-filter="copy">Copywriting</button>
+          <button class="tabs__item" role="tab" aria-selected="false" data-filter="website">Website</button>
+          <button class="tabs__item" role="tab" aria-selected="false" data-filter="print">Print design</button>
+        </div>
+
+        <div class="work__grid">
+          <article class="work-card" data-category="feed highlight menu">
+            <div class="work-card__media placeholder"><!-- <img src="assets/images/work/tunas-pantry.jpg" alt="tunas pantry"> --></div>
+            <h3 class="work-card__title">tunas pantry</h3>
+            <p class="work-card__meta">Feed, stories, highlights &amp; menu · Sample design</p>
+          </article>
+          <article class="work-card" data-category="feed highlight">
+            <div class="work-card__media placeholder"></div>
+            <h3 class="work-card__title">Dapur Sari</h3>
+            <p class="work-card__meta">Feed, stories &amp; highlights · Sample design</p>
+          </article>
+          <article class="work-card" data-category="feed">
+            <div class="work-card__media placeholder"></div>
+            <h3 class="work-card__title">lapis bakehouse</h3>
+            <p class="work-card__meta">9-post feed grid · Sample design</p>
+          </article>
+          <article class="work-card" data-category="print menu">
+            <div class="work-card__media placeholder"></div>
+            <h3 class="work-card__title">remah.</h3>
+            <p class="work-card__meta">Stickers &amp; price cards · Sample design</p>
+          </article>
+        </div>
+        <p class="work__empty" hidden>No samples in this category yet.</p>
+      </section>
+
+      <!-- ============ HOW IT WORKS ============ -->
+      <section class="how" id="how-it-works">
+        <header class="section-head">
+          <h2 class="section-head__title">How it works</h2>
+          <p class="section-head__desc">From the first chat to final files. Four simple steps, done together with you.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step__media placeholder"></div>
+            <p class="step__title">Say hi on WhatsApp and tell us about your business and what needs fixing.</p>
+            <span class="step__num">~01~</span>
+          </li>
+          <li class="step step--offset-1">
+            <div class="step__media placeholder"></div>
+            <p class="step__title">Send your brief: photos, product names, prices, and where people order.</p>
+            <span class="step__num">~02~</span>
+          </li>
+          <li class="step step--offset-2">
+            <div class="step__media placeholder"></div>
+            <p class="step__title">Pay a 50% deposit and we get to work. Most orders take 7 working days.</p>
+            <span class="step__num">~03~</span>
+          </li>
+          <li class="step">
+            <div class="step__media placeholder"></div>
+            <p class="step__title">Review it with two rounds of small revisions. Final files come once it’s fully paid.</p>
+            <span class="step__num">~04~</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============ PRICING ============ -->
+      <section class="pricing" id="pricing">
+        <header class="pricing__head">
+          <h2 class="section-head__title">Pricing</h2>
+          <p class="section-head__desc">Pay once, not monthly. Order one item or pick a package.</p>
+        </header>
+
+        <div class="plans">
+          <article class="plan">
+            <div class="plan__top">
+              <div class="plan__name-row"><h3 class="plan__name">Per item</h3></div>
+              <p class="plan__price"><span class="plan__from">from </span><span class="plan__amount">Rp10k</span><span class="plan__period">/ item</span></p>
+              <p class="plan__desc">Pick only what you need.</p>
+              <ul class="plan__features">
+                <li>Feed post from Rp35k</li>
+                <li>Digital menu from Rp75k</li>
+                <li>Print design from Rp15k</li>
+                <li>One-page website Rp150k</li>
+                <li>Captions &amp; chat templates from Rp10k</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/" class="btn btn--dark btn--block" target="_blank" rel="noopener">Order on WhatsApp</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <div class="plan__top">
+              <div class="plan__name-row">
+                <h3 class="plan__name">Mini Curate</h3>
+                <span class="pill pill--light">Good place to start</span>
+              </div>
+              <p class="plan__price"><span class="plan__amount">Rp99k</span><span class="plan__period">/ one-time</span></p>
+              <p class="plan__desc">Get your menu, highlights, and bio sorted.</p>
+              <ul class="plan__features">
+                <li>Digital menu</li>
+                <li>5 highlight covers</li>
+                <li>Instagram bio</li>
+                <li>Chat reply template (bonus)</li>
+                <li>2 rounds of small revisions</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/" class="btn btn--light btn--block" target="_blank" rel="noopener">Order on WhatsApp</a>
+          </article>
+
+          <article class="plan plan--bordered">
+            <div class="plan__top">
+              <div class="plan__name-row"><h3 class="plan__name">Full Curate</h3></div>
+              <p class="plan__price"><span class="plan__amount">Rp500k</span><span class="plan__period">/ one-time</span></p>
+              <p class="plan__desc">Your whole profile, done in one go.</p>
+              <ul class="plan__features">
+                <li>9-post feed grid</li>
+                <li>Digital menu + 5 highlight covers</li>
+                <li>Instagram bio + 5 captions</li>
+                <li>One-page website</li>
+                <li>2 post templates + chat reply template (bonus)</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/" class="btn btn--dark btn--block" target="_blank" rel="noopener">Order on WhatsApp</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="faq" id="faq">
+        <div class="faq__intro">
+          <h2 class="faq__title">Frequently asked questions</h2>
+          <p class="faq__desc">Can’t find your question? Message us on WhatsApp.</p>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq-item" open>
+            <summary class="faq-item__q">What does CurateLab actually do?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <p class="faq-item__a">We design the parts of your profile buyers look at first: feed, menu, highlights, bio, captions, and a one-page website. We also design print pieces like stickers, banners, and menus, which you can print anywhere. Product photos and short videos too, in Malang.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">How long until my profile is ready?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <p class="faq-item__a">Usually 7 working days after we have your full brief and the 50% deposit. Need it in under 3 working days? There’s a 30–50% rush fee, if we have room.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">Do I need to provide my own photos?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <p class="faq-item__a">For design work, yes. No photos yet? Book our product photo service (Malang only, from Rp25k per photo).</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">How do I pay?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <p class="faq-item__a">50% up front, the rest before we send the final files. The deposit can’t be refunded once work has started.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">How many revisions do I get?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <p class="faq-item__a">Two rounds of small changes, like colors, text, and layout. Extra small revisions are Rp20k each. A whole new concept counts as a new order.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__q">Do you work with businesses outside Malang?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <p class="faq-item__a">Yes, design work happens online. Photo and video shoots are Malang only.</p>
+          </details>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <div class="site-footer__check">
+        <p class="footer-label">Free profile check</p>
+        <a href="https://wa.me/" class="profile-check" target="_blank" rel="noopener">
+          <span class="profile-check__text">Check your profile in a minute</span>
+          <span class="profile-check__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="site-footer__links">
+        <ul class="footer-col">
+          <li><a href="#">Home</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#services">Feed design</a></li>
+          <li><a href="#services">Digital menu</a></li>
+          <li><a href="#services">Highlight cover</a></li>
+          <li><a href="#services">Copywriting</a></li>
+          <li><a href="#services">One-page website</a></li>
+          <li><a href="#services">Photo &amp; video</a></li>
+          <li><a href="#services">Print design</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><span>Contact</span></li>
+          <li><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:hello@curatelab.id">Email</a></li>
+          <li><span>Malang, Indonesia</span></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>Copyright © 2026 CurateLab. Curated to be clicked. All rights reserved.</p>
+      <p>An entrepreneurship course project, FIB Universitas Brawijaya</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

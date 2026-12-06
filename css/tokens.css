@@ -1,0 +1,36 @@
+/* Design tokens — diambil dari Figma "CurateLab — Website (EN)" */
+:root {
+  /* Colors */
+  --color-bg: #f4f4f4;
+  --color-surface: #ffffff;
+  --color-ink: #171717;        /* neutral/900 */
+  --color-ink-warm: #1c1917;
+  --color-muted: #525252;      /* neutral/600 */
+  --color-gray-500: #737373;   /* neutral/500 */
+  --color-gray-400: #808080;
+  --color-gray-350: #8c8c8c;
+  --color-gray-300: #9e9e9e;
+  --color-gray-200: #a6a6a6;
+  --color-lead: #6e6a64;
+  --color-line: #d4d4d4;       /* neutral/300 */
+  --color-line-soft: #e5e5e5;  /* neutral/200 */
+  --color-line-dark: #404040;
+  --color-placeholder: #d9d9d9;
+  --color-video: #b5b5b5;
+  --color-overlay: rgba(18, 18, 18, 0.7);
+
+  /* Typography */
+  --font-display: "Inter", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --fs-display: clamp(40px, 4.45vw, 64px);
+  --fs-h2: clamp(32px, 3.2vw, 46px);
+  --fs-h3: clamp(24px, 2.2vw, 32px);
+  --fs-lead: clamp(16px, 1.4vw, 20px);
+
+  /* Layout */
+  --container: 1280px;
+  --gutter: clamp(20px, 5.55vw, 80px);
+  --section-gap: clamp(72px, 8.4vw, 121px);
+  --radius-pill: 999px;
+}

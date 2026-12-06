@@ -1,0 +1,67 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line-soft);
+}
+.site-header__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px var(--gutter);
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.nav { display: flex; align-items: center; font-size: 15px; font-weight: 500; }
+.nav--primary { gap: 32px; color: var(--color-ink-warm); }
+.nav--secondary { gap: 16px; }
+.nav a { transition: opacity .2s; }
+.nav a:hover { opacity: .6; }
+.nav__divider { color: var(--color-muted); }
+.nav__cta { color: var(--color-ink-warm); }
+
+.lang-switch { display: flex; gap: 4px; color: var(--color-muted); }
+.lang-switch__btn { font-weight: 500; color: var(--color-muted); }
+.lang-switch__btn.is-active { font-weight: 700; }
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  color: var(--color-ink-warm);
+}
+
+/* Mobile */
+.nav-toggle { display: none; width: 28px; height: 20px; position: relative; }
+.nav-toggle span {
+  position: absolute; left: 0; right: 0; height: 2px; background: var(--color-ink);
+  transition: transform .25s, top .25s;
+}
+.nav-toggle span:first-child { top: 5px; }
+.nav-toggle span:last-child  { top: 13px; }
+.nav-toggle[aria-expanded="true"] span:first-child { top: 9px; transform: rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span:last-child  { top: 9px; transform: rotate(-45deg); }
+
+.mobile-nav { display: none; }
+
+@media (max-width: 960px) {
+  .site-header__inner { padding-block: 20px; }
+  .nav--primary, .nav--secondary { display: none; }
+  .logo { position: static; transform: none; }
+  .nav-toggle { display: block; }
+
+  .mobile-nav {
+    flex-direction: column;
+    padding: 8px var(--gutter) 24px;
+    font-size: 18px;
+    font-weight: 500;
+  }
+  .mobile-nav a { padding: 12px 0; border-bottom: 1px solid var(--color-line-soft); }
+  .mobile-nav.is-open { display: flex; }
+}
