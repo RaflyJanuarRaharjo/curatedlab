@@ -25,6 +25,8 @@
   animation: hero-in 1s cubic-bezier(.2, .7, .2, 1) forwards;
 }
 .js .hero__lead { animation-delay: .15s; }
+.js.is-loading .hero__title,
+.js.is-loading .hero__lead { animation-play-state: paused; }
 @keyframes hero-in { to { opacity: 1; transform: none; } }
 
 /* ---------- Header mengecil saat scroll ---------- */

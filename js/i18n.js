@@ -105,6 +105,7 @@
     "hero.title": "Profil bisnismu,<br /><span class=\"hero__title-muted\">dikurasi agar diklik</span>",
     "meta.title": "CurateLab — Profil bisnismu, dikurasi agar diklik",
     "meta.description": "Kami mendesain feed, menu, highlight, bio, dan situsmu agar pengunjung cepat menemukan produk, harga, dan cara memesan.",
+    "loader.tagline": "Dikurasi agar diklik",
     "ill.online": "online",
     "ill.chat1": "Halo! Aku punya toko roti kecil.",
     "ill.chat2": "Menu dan feed-ku perlu diperbarui.",
