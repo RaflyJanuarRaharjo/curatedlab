@@ -1,0 +1,141 @@
+/* ==========================================================
+   Konsultasi — chat template + cek profil (js/consult.js)
+   ========================================================== */
+.consult {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+  padding-top: 48px;
+  border-top: 1px solid var(--color-line);
+}
+
+.consult__intro { display: flex; flex-direction: column; gap: 20px; }
+@media (min-width: 961px) { .consult__intro { position: sticky; top: 120px; } }
+.consult__eyebrow { font-size: 14px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--color-gray-500); }
+.consult__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+.consult__desc { font-size: var(--fs-lead); font-weight: 500; max-width: 520px; }
+.consult__note { font-size: 14px; color: var(--color-gray-400); max-width: 480px; }
+.consult__form-link { font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Jendela chat ---------- */
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  height: 640px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 24px;
+  overflow: hidden;
+}
+.chat-box__head {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-line-soft);
+}
+.chat-box__avatar {
+  display: grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--color-ink); color: #fff;
+  font-weight: 800; font-size: 17px;
+}
+.chat-box__who { display: flex; flex-direction: column; line-height: 1.3; }
+.chat-box__who small { font-size: 12px; color: var(--color-gray-500); }
+.chat-box__reset {
+  margin-left: auto;
+  padding: 6px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  font-size: 13px; font-weight: 500; color: var(--color-gray-500);
+  white-space: nowrap;
+}
+.chat-box__reset:hover { color: var(--color-ink); border-color: var(--color-ink); }
+
+.chat-box__log {
+  flex: 1;
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 20px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.chat-box__noscript { padding: 20px; }
+
+/* Gelembung */
+.msg {
+  max-width: 85%;
+  padding: 11px 15px;
+  border-radius: 18px;
+  font-size: 15px;
+  line-height: 1.5;
+  animation: msg-in .3s cubic-bezier(.2, .8, .2, 1);
+}
+.msg--bot { align-self: flex-start; background: #f1f1f1; border-bottom-left-radius: 6px; }
+.msg--user { align-self: flex-end; background: var(--color-ink); color: #fff; border-bottom-right-radius: 6px; }
+.msg__meta { display: block; margin-bottom: 2px; font-size: 12px; font-weight: 500; color: var(--color-gray-500); }
+.msg__tag {
+  display: inline-grid; place-items: center;
+  width: 20px; height: 20px; margin-right: 8px; border-radius: 50%;
+  font-size: 12px; font-weight: 700; vertical-align: -3px;
+}
+.msg__tag.is-ok  { background: var(--color-ink); color: #fff; }
+.msg__tag.is-tip { border: 1.5px solid var(--color-ink); }
+
+/* Indikator mengetik */
+.msg--typing { padding: 14px 16px; }
+.typing-dots { display: flex; gap: 4px; }
+.typing-dots i {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--color-gray-400);
+  animation: dot 1s infinite ease-in-out;
+}
+.typing-dots i:nth-child(2) { animation-delay: .15s; }
+.typing-dots i:nth-child(3) { animation-delay: .3s; }
+
+/* Skor di dalam chat */
+.score { display: block; font-family: var(--font-display); font-size: 56px; line-height: 1; letter-spacing: -0.04em; color: var(--color-gray-300); }
+.score b { font-weight: 400; color: var(--color-ink); }
+.score__tier { display: block; margin-top: 6px; font-size: 17px; }
+.score__how { display: block; margin-top: 4px; color: var(--color-gray-500); }
+
+/* Tombol pilihan (chips) */
+.chat-box__chips {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  max-height: 168px;
+  padding: 14px 20px 18px;
+  border-top: 1px solid var(--color-line-soft);
+  overflow-y: auto;
+}
+.chat-box__chips:empty { display: none; }
+.chip {
+  padding: 9px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 14px; font-weight: 500; line-height: 1.3;
+  text-align: left;
+  transition: border-color .2s, background .2s, color .2s;
+  animation: msg-in .3s ease both;
+}
+.chip:hover { border-color: var(--color-ink); }
+.chip--primary { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
+.chip--primary:hover { opacity: .85; }
+.chip--link { text-decoration: none; }
+
+@keyframes msg-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes dot { 0%, 60%, 100% { transform: translateY(0); opacity: .5; } 30% { transform: translateY(-3px); opacity: 1; } }
+
+@media (max-width: 960px) {
+  .consult { grid-template-columns: 1fr; gap: 32px; }
+  .chat-box { height: 580px; border-radius: 20px; }
+  .msg { max-width: 92%; font-size: 14px; }
+  .chat-box__head { padding: 14px 16px; }
+  .chat-box__log { padding: 16px; }
+  .chat-box__chips { max-height: 140px; padding: 12px 16px 14px; }
+  .chip { font-size: 13px; padding: 8px 12px; }
+}

@@ -16,8 +16,8 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const start = performance.now();
 
-  // Aset yang ditunggu: font + semua <img> di halaman (video tidak ditunggu)
-  const imgs = [...document.images].filter((img) => !img.complete);
+  // Aset yang ditunggu: font + <img> non-lazy (video & gambar lazy tidak ditunggu)
+  const imgs = [...document.images].filter((img) => !img.complete && img.loading !== "lazy");
   const tasks = [document.fonts ? document.fonts.ready : Promise.resolve(), ...imgs.map((img) =>
     new Promise((res) => { img.addEventListener("load", res, { once: true }); img.addEventListener("error", res, { once: true }); })
   )];

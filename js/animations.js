@@ -19,6 +19,7 @@
     [".tabs", "fade", 0],
     [".work-card", "up", 120],
     [".plan", "up", 120],
+    [".consult__intro, .chat-box", "up", 120],
     [".faq__intro", "up", 0],
     [".faq-item", "up", 70],
     [".site-footer__check, .footer-col", "up", 80],

@@ -85,8 +85,7 @@
       <div class="hero__showcase">
         <div class="hero__sticky">
           <div class="hero__frame">
-            <!-- Taruh file video di assets/video/hero.mp4 -->
-            <video class="hero__video" autoplay muted loop playsinline preload="metadata">
+            <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/images/hero-poster.jpg">
               <source src="assets/video/hero.mp4" type="video/mp4" />
             </video>
             <span class="pill pill--dark hero__label" data-i18n="hero.label">Sample designs · fictional businesses</span>
@@ -362,6 +361,32 @@
         </div>
       </section>
 
+      <!-- ============ KONSULTASI (chat template + cek profil 7 soal) ============ -->
+      <section class="consult" id="profile-check">
+        <div class="consult__intro">
+          <p class="consult__eyebrow" data-i18n="check.eyebrow">Free consultation</p>
+          <h2 class="consult__title" data-i18n="check.title">Ask CurateLab anything about your profile</h2>
+          <p class="consult__desc" data-i18n="check.desc">Pick a question and the answer appears right away. Or check your business profile in 1 minute.</p>
+          <p class="consult__note" data-i18n="check.note">Answers come from templates we prepared, not a live AI. A simulation for the Entrepreneurship course at FIB Universitas Brawijaya. Nothing you choose is saved.</p>
+          <a class="consult__form-link" href="#" target="_blank" rel="noopener" hidden data-i18n="check.formLink">Prefer Google Form? Fill it there →</a>
+        </div>
+
+        <!-- Jendela chat: isinya dibuat oleh js/consult.js -->
+        <div class="chat-box">
+          <div class="chat-box__head">
+            <span class="chat-box__avatar" aria-hidden="true">c</span>
+            <div class="chat-box__who">
+              <b>CurateLab</b>
+              <small data-i18n="check.status">Template answers · instant</small>
+            </div>
+            <button type="button" class="chat-box__reset" data-action="reset" data-i18n="check.reset">Restart</button>
+          </div>
+          <div class="chat-box__log" role="log" aria-live="polite"></div>
+          <div class="chat-box__chips" aria-label="Choose a question"></div>
+          <noscript><p class="chat-box__noscript">Turn on JavaScript to use the consultation.</p></noscript>
+        </div>
+      </section>
+
       <!-- ============ FAQ ============ -->
       <section class="faq" id="faq">
         <div class="faq__intro">
@@ -405,7 +430,7 @@
     <div class="site-footer__top">
       <div class="site-footer__check">
         <p class="footer-label" data-i18n="footer.check">Free profile check</p>
-        <a href="https://wa.me/" class="profile-check" target="_blank" rel="noopener">
+        <a href="#profile-check" class="profile-check">
           <span class="profile-check__text" data-i18n="footer.checkText">Check your profile in a minute</span>
           <span class="profile-check__arrow" aria-hidden="true">→</span>
         </a>
@@ -450,6 +475,7 @@
   <script src="js/loader.js" defer></script>
   <script src="js/i18n.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/consult.js" defer></script>
   <script src="js/animations.js" defer></script>
 </body>
 </html>

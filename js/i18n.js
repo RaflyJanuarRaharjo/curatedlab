@@ -121,7 +121,14 @@
     "ill.wip": "Dikerjakan",
     "ill.ready": "Selesai",
     "ill.final": "File final",
-    "ill.fullyPaid": "Sudah lunas · siap dipakai"
+    "ill.fullyPaid": "Sudah lunas · siap dipakai",
+    "check.eyebrow": "Konsultasi gratis",
+    "check.title": "Tanya CurateLab soal profil usahamu",
+    "check.desc": "Pilih pertanyaan, jawabannya langsung muncul. Atau cek profil usahamu dalam 1 menit.",
+    "check.note": "Jawaban berasal dari template yang kami siapkan, bukan AI sungguhan. Simulasi untuk tugas mata kuliah Kewirausahaan FIB Universitas Brawijaya. Pilihanmu tidak disimpan.",
+    "check.formLink": "Lebih suka Google Form? Isi di sana →",
+    "check.status": "Jawaban template · langsung muncul",
+    "check.reset": "Mulai ulang"
   };
 
   const SUPPORTED = ["en", "id"];
