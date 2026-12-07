@@ -39,9 +39,24 @@
 }
 .work-card { display: flex; flex-direction: column; }
 .work-card[hidden] { display: none; }
-.work-card__media { aspect-ratio: 621 / 351; margin-bottom: 20px; overflow: hidden; }
-.work-card__media img { transition: transform .5s ease; }
-.work-card:hover .work-card__media img { transform: scale(1.03); }
+.work-card__media {
+  aspect-ratio: 621 / 351;
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: var(--color-placeholder);
+}
+.work-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+}
+/* Gambar sedikit zoom-out saat kartu muncul, lalu zoom-in halus saat hover */
+.js .work-card[data-reveal] .work-card__media img { transform: scale(1.08); transition-duration: 1.2s; }
+.js .work-card.is-visible .work-card__media img { transform: scale(1); }
+.js .work-card.is-settled .work-card__media img { transition-duration: .6s; }
+.work-card:hover .work-card__media img,
+.js .work-card.is-visible:hover .work-card__media img { transform: scale(1.03); }
 .work-card__title { font-weight: 600; font-size: var(--fs-h3); line-height: 1.5; }
 .work-card__meta { margin-top: 2px; font-size: clamp(16px, 1.7vw, 24px); line-height: 1.5; }
 .work__empty { margin-top: 40px; color: var(--color-gray-500); text-align: center; }
