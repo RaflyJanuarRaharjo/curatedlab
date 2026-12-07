@@ -162,7 +162,9 @@
 
     if (reduceMotion) return;
 
-    if (showcase && frame) {
+    if (showcase && frame && !isDesktop()) {
+      applyShowcase(1);                              // mobile: video langsung utuh
+    } else if (showcase && frame) {
       const top = showcase.getBoundingClientRect().top;
       applyShowcase(easeInOut(clamp((vh - top) / (vh + vh * SHOWCASE.growUntil))));
     }
