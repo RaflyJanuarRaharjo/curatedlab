@@ -43,13 +43,9 @@
   --inset-bottom: 40%;
   --radius: 0px;
   --zoom: 1.25;
-  /* Bingkai mengikuti rasio video (1440x1024) supaya slide selalu terlihat utuh */
+  /* Full kiri-kanan; video di-crop atas-bawah (object-fit: cover) */
   position: absolute;
-  left: 50%;
-  top: 50%;
-  width: min(100%, calc((100vh - var(--header-h-scrolled)) * 1440 / 1024));
-  aspect-ratio: 1440 / 1024;
-  transform: translate(-50%, -50%);
+  inset: 0;
   background: var(--color-video);
   clip-path: inset(var(--inset-top) var(--inset-x) var(--inset-bottom) round var(--radius));
   will-change: clip-path;
@@ -73,6 +69,6 @@
   /* Mobile: video tidak ditahan, langsung tampil selebar layar */
   .hero__showcase { height: auto; }
   .hero__sticky { position: relative; top: auto; height: auto; }
-  .hero__frame { position: relative; left: auto; top: auto; width: 100%; transform: none; }
+  .hero__frame { position: relative; inset: auto; width: 100%; aspect-ratio: 1440 / 1024; }
   .hero__label { right: 12px; bottom: calc(var(--inset-bottom) + 12px); font-size: 12px; }
 }
