@@ -38,3 +38,4 @@
   .faq__list { padding-left: 0; border-left: 0; }
   .faq-item__q { font-size: 18px; }
 }
+.faq__desc a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }

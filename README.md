@@ -41,8 +41,8 @@ npx serve .
 - `assets/video/hero.mp4` — video hero.
 - Gambar karya: ganti `<div class="work-card__media placeholder">` isinya dengan `<img>`.
 - Gambar langkah "How it works": sama, di `.step__media`.
-- Link WhatsApp: ganti semua `https://wa.me/` jadi `https://wa.me/62xxxxxxxxxx`.
-- Email & Instagram di footer.
+- Link: Instagram, form pemesanan, X, dan email sudah terpasang di header, pricing, FAQ, footer, dan chat konsultasi.
+- Tidak ada link WhatsApp; pemesanan lewat form, kontak lewat DM Instagram.
 
 ## Bahasa (EN / ID)
 
@@ -59,5 +59,5 @@ npx serve .
 - "Cek profil usahaku" menjalankan 7 soal (soal 7 terbalik, soal 4 hanya "Ya" yang benar), masukan muncul per jawaban, skor di akhir.
 - Tidak ada data yang dikirim atau disimpan.
 - Atur di bagian atas `js/consult.js`:
-  - `FORM_URL` → link Google Form. Jika diisi, muncul tombol "Lebih suka Google Form?".
-  - `WA_NUMBER` → nomor WA CurateLab (format `62xxxxxxxxxx`).
+  - `CHECK_FORM_URL` → link Google Form "Cek Profil Usahamu". Jika diisi, muncul tombol "Lebih suka Google Form?".
+  - `ORDER_FORM_URL` → form pemesanan, `IG_URL` → Instagram CurateLab (untuk DM).
